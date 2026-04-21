@@ -140,5 +140,3 @@ npx prisma migrate dev # Chạy migration mới
 ---
 
 ## Liên hệ
-
-## From BKISC wit luv
